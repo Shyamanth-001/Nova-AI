@@ -1,0 +1,6 @@
+{
+  "name": "Simple Task Manager",
+  "description": "An AI-powered Executive Assistant dashboard that intelligently prioritizes your tasks, manages deadlines with Rescue Mode, and provides predictive analytics to optimize your productivity.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
